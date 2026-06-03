@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyCharm/IntelliJ
+.idea/
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Spotify auth token cache file created by spotipy
+.cache
+
+# Environments
+.env
+
+# OS metadata
+.DS_Store
+Thumbs.db
